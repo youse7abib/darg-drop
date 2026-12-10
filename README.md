@@ -1,27 +1,23 @@
-# 🖱️ Drag & Drop Text (HTML, CSS, JavaScript)
+# Drag and Drop
 
-A simple **Drag and Drop project** built using **HTML, CSS, and JavaScript**.  
-This app allows users to create draggable text items and move them between multiple boxes.  
+A drag-and-drop board: type an item, drop it in a column, move it between columns by dragging.
 
----
+## What it does
 
-## 🚀 Features
+- Adds a new draggable item to the first column from the input.
+- Uses the HTML5 drag-and-drop API (`dragstart`, `dragover`, `drop`) to move items between the columns.
+- Marks the column under the cursor while dragging, so the drop target is obvious.
 
-- Add new text items dynamically  
-- Drag text items between boxes  
-- Visual feedback when dragging over a box  
-- Fully responsive layout  
-- Lightweight — no external libraries needed  
+## Stack
 
----
+HTML, CSS and vanilla JavaScript.
 
-## 🛠️ Technologies Used
+## Run it
 
-- **HTML5** – Structure and `draggable` attribute  
-- **CSS3** – Styling and hover/drag effects  
-- **JavaScript (ES6)** – Drag & drop logic  
+Open `index.html`.
 
----
+## Files
 
-## 📂 Project Structure
-
+- `index.html` - columns and input
+- `main.js` - add item, drag state, drop handling
+- `style.css` - layout and drag styling
